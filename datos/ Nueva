@@ -1,0 +1,13 @@
+tipo:Extra:23000:70.0
+tipo:Corriente:22450:60.0
+tipo:Mixta:24560:78.0
+tipo:Premium:25400:100.0
+surtidor:Valentina:Extra:0.0:Corriente:0.0:Mixta:0.0:Premium:0.0
+surtidor:Sofía:Extra:0.0:Corriente:0.0:Mixta:0.0:Premium:0.0
+surtidor:Ana:Extra:0.0:Corriente:0.0:Mixta:0.0:Premium:0.0
+surtidor:Catalina:Extra:0.0:Corriente:0.0:Mixta:0.0:Premium:0.0
+empleado:Ana:0
+empleado:Gabriela:0
+empleado:Sofía:0
+empleado:Valentina:0
+empleado:Catalina:0
